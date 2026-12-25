@@ -20,3 +20,7 @@ _In progress_
 
 ## Dashboard
 _Coming soon_ 
+
+## Project Files
+- `pizza_sales_analysis.sql`: SQL queries
+- `Dataset/sales_pizza.csv`: dataset
