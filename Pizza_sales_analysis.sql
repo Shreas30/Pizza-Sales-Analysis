@@ -12,3 +12,18 @@ SELECT COUNT( DISTINCT order_id)  AS total_orders FROM sales_pizza;
 
 --5.Average pizzas per order
 SELECT SUM(quantity) / COUNT(DISTINCT order_id) AS avg_pizzas_per_order FROM sales_pizza;
+
+--6.Daily Trends
+SELECT DAYNAME(order_date) AS order_days ,COUNT(DISTINCT order_id) AS Total_orders 
+FROM sales_pizza 
+GROUP BY DAYNAME(order_date);
+
+--7.Hourly Trends
+SELECT HOUR(order_time) AS time_of_orders , COUNT(DISTINCT order_id) AS orders
+FROM sales_pizza 
+GROUP BY HOUR(order_time);
+
+--8.Percentage of sales by pizza category
+SELECT pizza_category , SUM(total_price) AS sales , SUM(total_price) * 100 / (SELECT SUM(total_price) FROM sales_pizza) AS percentage_sales 
+FROM sales_pizza
+GROUP BY pizza_category;
