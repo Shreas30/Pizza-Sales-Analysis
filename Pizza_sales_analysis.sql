@@ -27,3 +27,10 @@ GROUP BY HOUR(order_time);
 SELECT pizza_category , SUM(total_price) AS sales , SUM(total_price) * 100 / (SELECT SUM(total_price) FROM sales_pizza) AS percentage_sales 
 FROM sales_pizza
 GROUP BY pizza_category;
+
+-- 9.Percentage of sales by pizza size
+SELECT pizza_size , SUM(total_price) AS sales_of_pizza , SUM(total_price) * 100 / (SELECT SUM(total_price) FROM sales_pizza) AS percentage_sales
+FROM sales_pizza
+GROUP BY pizza_size
+ORDER BY percentage_sales ;
+
