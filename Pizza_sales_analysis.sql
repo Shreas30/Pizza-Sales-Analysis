@@ -34,3 +34,18 @@ FROM sales_pizza
 GROUP BY pizza_size
 ORDER BY percentage_sales ;
 
+-- 10.Total pizzas sold by pizza category
+SELECT pizza_category , SUM(quantity) AS pizzas_sold FROM sales_pizza
+GROUP BY pizza_category;
+
+-- 11.Top 5 best sellers by total pizzas sold
+SELECT pizza_name , SUM(quantity) AS pizzas_sold FROM sales_pizza
+GROUP BY pizza_name
+ORDER BY SUM(quantity) DESC 
+LIMIT 5 ;
+
+-- 12.Bottom 5 worst sellers by total pizzas sold
+SELECT pizza_name , SUM(quantity) AS pizzas_sold FROM sales_pizza
+GROUP BY pizza_name
+ORDER BY SUM(quantity) 
+LIMIT 5 ;
