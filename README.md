@@ -19,6 +19,9 @@ MySQL Workbench, Excel
 - Friday is the busiest day, with 3,538 orders
 - Orders peak from 12 to 1 pm, and rise again at 5 to 6 pm
 - Classic is the top category, with about 26.9% of sales
+- Large is the most popular size by sales (45.9%), while XL and XXL together are under 2%
+- The Classic Deluxe Pizza is the best seller (2,453 sold)
+- The Brie Carre Pizza is the worst seller (490 sold)
 
 ## Dashboard
 _Coming soon_ 
